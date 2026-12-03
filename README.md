@@ -1,8 +1,18 @@
 # Jujuba para Windows
 
-[Baixar o instalador x64 da versão mais recente](https://github.com/valentelucass/jujuba-realeases/releases/latest)
+[![Baixar o Jujuba para Windows 64 bits](assets/baixar-windows.svg)](https://github.com/valentelucass/jujuba-realeases/releases/latest)
 
-Abra **Atualizações** no rodapé do Jujuba para consultar e instalar uma nova versão. A partir da versão 0.1.91, o aplicativo consulta este repositório. Para migrar de uma versão anterior, execute o instalador mais recente sobre a instalação existente.
+O Jujuba reúne um explorador de bancos de dados, o monitor de processos do PM2 e fluxogramas com IA. O explorador aceita SQL Server, MySQL, PostgreSQL, SQLite, MongoDB e Redis.
+
+### Monitor de banco em ação
+
+![Demonstração animada do monitor de banco do Jujuba](assets/monitor-do-banco.gif)
+
+## Instalar ou atualizar
+
+1. Abra a [versão mais recente](https://github.com/valentelucass/jujuba-realeases/releases/latest) e, em **Assets**, baixe o arquivo `Jujuba_*_x64-setup.exe`.
+2. Execute o instalador e abra o Jujuba pelo menu Iniciar.
+3. A partir da versão **0.1.91**, abra **Atualizações** no rodapé do Jujuba para consultar e instalar novas versões. Para migrar de uma versão anterior, execute o instalador mais recente sobre a instalação existente.
 
 O instalador, a assinatura usada pelo atualizador e o manifesto de cada versão estão no [histórico de releases](https://github.com/valentelucass/jujuba-realeases/releases).
 
